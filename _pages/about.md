@@ -6,7 +6,13 @@ redirect_from:
   - /about.html
 ---
 
-I am economist at the Central Bank of Turkiye.
+Welcome to my page!
+
+I am economist at the Central Bank of Turkiye. I obtained my PhD in 2026 at the University of Southern California. 
+
+My main research interests are macro-labor and economics of AI.
+
+Contact me at: ykutsalkoca[at]gmail.com
 
 ## Research
 
