@@ -6,7 +6,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate in the Economics department of the University of Southern California.
+I am economist at the Central Bank of Turkiye.
 
 ## Research
 
@@ -20,7 +20,7 @@ Existing measures of occupational AI exposure ignore worker reallocation, failin
 
 With Serap Inci Ozyer Koca. *Draft soon.*
 
-We study a competitive economy in which firms choose whether to automate and design junior jobs by setting their learning content. We show that, when workers cannot finance expertise acquisition, the welfare loss is driven mostly by reduced learning within junior jobs, rather than by fewer firms providing learning. In this economy, inexperienced workers acquire transferable expertise through entry-level tasks, and because wages cannot go below zero, learning must be financed through productive work within the same job. When automation extends beyond the entry-level task range and adoption costs are sufficiently low, nonadopters dilute learning with higher-level tasks on which juniors are less productive than seniors. This reduces the stationary supply of experienced workers. Calibrated to software developers using task-level LLM usage and time-use data, junior learning time falls by 59 percent at zero adoption cost. Stationary consumption falls 10.5 percent below the unconstrained benchmark. Over the transition, there is an initial output boom, though the discounted consumption falls 5.8 percent. We compare two policies funded by adopters. A nonadoption rebate that restores the efficient adoption share recovers less than 5 percent of the stationary loss, and the consumption-maximizing rebate recovers 40 percent only by reducing adoption far below that share. A training subsidy instead increases the learning content of junior jobs and recovers 92 percent of the stationary loss while supporting substantially more automation.
+We study a competitive economy in which firms choose whether to automate and design junior jobs by setting their learning content. We show that, when workers cannot finance training, the welfare loss is driven mostly by reduced learning within junior jobs, rather than by fewer firms providing learning. In this economy, junior workers acquire training through entry-level tasks, and because wages cannot go below zero, learning must be financed through productive work within the same job. When automation extends beyond the entry-level task range and adoption costs are sufficiently low, nonadopters dilute learning with higher-level tasks on which juniors are less productive than seniors. This reduces the senior stock. Calibrated to software developers using task-level AI usage data, the results show that junior learning time falls by 59 percent at zero adoption cost. Stationary consumption falls 10.5 percent below the efficient benchmark. Over the transition, there is an initial output boom, though the discounted consumption drops by 5.8 percent. We compare two policies funded by adopters. A nonadoption rebate that restores the efficient-benchmark adoption share recovers less than 5 percent of the stationary loss, and the consumption-maximizing rebate recovers 40 percent only by reducing adoption far below that share. A training subsidy instead increases the learning content of junior jobs and recovers 92 percent of the stationary loss while supporting substantially more automation.
 
 ## Teaching
 Teaching Assistant at the University of Southern California for
